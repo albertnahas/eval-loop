@@ -6,6 +6,5 @@
     "name": "Albert Nahas",
     "email": "albertonahas92@gmail.com"
   },
-  "keywords": ["evaluation", "quality", "iteration", "review", "rubric", "judge"],
-  "hooks": "./hooks/hooks.json"
+  "keywords": ["evaluation", "quality", "iteration", "review", "rubric", "judge"]
 }
