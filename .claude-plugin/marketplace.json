@@ -1,0 +1,22 @@
+{
+  "name": "eval-loop",
+  "description": "Structured generate → evaluate → improve loop with configurable rubrics and LLM-as-judge scoring",
+  "owner": {
+    "name": "Albert Nahas",
+    "email": "albertonahas92@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "eval-loop",
+      "description": "Structured eval loop — auto-generates rubrics, evaluates output, iterates until quality thresholds are met",
+      "version": "1.0.0",
+      "author": {
+        "name": "Albert Nahas",
+        "email": "albertonahas92@gmail.com"
+      },
+      "source": "./",
+      "category": "quality",
+      "keywords": ["evaluation", "quality", "iteration", "review", "rubric", "judge"]
+    }
+  ]
+}

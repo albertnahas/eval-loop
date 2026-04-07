@@ -1,0 +1,11 @@
+{
+  "name": "eval-loop",
+  "version": "1.0.0",
+  "description": "Structured generate → evaluate → improve loop with configurable rubrics and LLM-as-judge scoring. Iterates until output meets quality thresholds.",
+  "author": {
+    "name": "Albert Nahas",
+    "email": "albertonahas92@gmail.com"
+  },
+  "keywords": ["evaluation", "quality", "iteration", "review", "rubric", "judge"],
+  "hooks": "./hooks/hooks.json"
+}
