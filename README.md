@@ -1,3 +1,11 @@
+> [!IMPORTANT]
+> **Moved.** This project now lives in [albertnahas/skills](https://github.com/albertnahas/skills) (`/eval-loop`, `skills/engineering/eval-rubric` and `hooks/eval-loop`), one Claude Code plugin with the rest of my skills and hooks. This repo is archived and gets no updates.
+>
+> ```bash
+> claude plugin marketplace add albertnahas/skills
+> claude plugin install albertnahas-skills@albertnahas
+> ```
+
 # eval-loop
 
 Structured **generate → evaluate → improve** loop for [Claude Code](https://claude.ai/code). Auto-generates rubrics, self-evaluates output, and iterates until quality thresholds are met.
